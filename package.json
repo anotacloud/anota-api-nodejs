@@ -1,0 +1,43 @@
+{
+  "name": "@anotacloud/anota-api",
+  "version": "1.0.0",
+  "description": "Official NodeJS/TypeScript client for the anota API — forms, submissions, logic, webhooks. anota.cloud",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "README.es.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test --experimental-transform-types \"tests/*.test.ts\""
+  },
+  "keywords": [
+    "anota",
+    "forms",
+    "api-client",
+    "sdk",
+    "nodejs",
+    "typescript"
+  ],
+  "homepage": "https://anota.cloud/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anotacloud/anota-api-nodejs.git"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
