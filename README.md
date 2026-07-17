@@ -23,6 +23,21 @@ straight from GitHub as above, or download the
 [ZIP](https://github.com/anotacloud/anota-api-nodejs/archive/refs/heads/main.zip)
 / [Tarball](https://github.com/anotacloud/anota-api-nodejs/archive/refs/heads/main.tar.gz).
 
+## Publish to npm
+
+Once the package is published to the npm registry, the standard install is:
+
+```bash
+npm install @anotacloud/anota-api
+```
+
+This becomes available after the first release is published. Publishing is
+automated: the [`publish`](.github/workflows/publish.yml) workflow runs whenever
+a GitHub Release is published (and can be re-run manually from the Actions tab).
+It requires a repository secret named `NPM_TOKEN` — until that secret is added
+the workflow logs a skip message and exits successfully, so the GitHub install
+above remains the way to get the client in the meantime.
+
 ## Quickstart
 
 ```typescript
