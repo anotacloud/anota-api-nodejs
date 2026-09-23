@@ -1,6 +1,6 @@
 {
   "name": "@anotacloud/anota-api",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Official NodeJS/TypeScript client for the anota API — forms, submissions, logic, webhooks. anota.cloud",
   "type": "module",
   "main": "dist/index.js",
